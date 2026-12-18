@@ -1,0 +1,17 @@
+INSIGHTS - Sales Uplift: Strategy Insights from Multi-Region Retail Data (Jan-Dec 2024, 120,000 transactions)
+
+Headline: Total sales INR 1,792.1 M | 120,000 transactions | 23,272 unique customers | Average order value INR 14,935
+
+- Sales are accelerating into the last quarter. Q4 (last quarter) delivered INR 599.9 M, 33.5% of the full-year sales, and December was the peak month at INR 223.2 M. Q4 region ranking: North 182.6 M, West 168.6 M, South 146.1 M, East 102.6 M.
+
+- Online has overtaken Offline. The Online share of monthly sales climbed from 36.8% in January to 51.1% in December, and Online beat Offline in December (INR 114.0 M vs 109.2 M). Online is now the growth engine (44.4% of the full year), so next-quarter budget should shift toward online campaigns while keeping stores stocked for the festive peak.
+
+- Revenue is highly concentrated in two products. Laptop Pro 14 (46.8% of revenue) and Smartphone X (28.6%) together give 75.4% of all sales. The other top-5 products (Smart Watch, Air Fryer, Mixer Grinder) each add only about 3-4%. Focus next quarter on protecting laptop/smartphone stock and pushing accessories and home appliances as add-ons.
+
+- Category trend: Electronics is rising (share 78.8% in H1 to 83.2% in H2), while Clothing is falling (6.1% to 3.7%) and Home & Kitchen is slipping (10.6% to 9.2%). Beauty and Grocery are stable but very small. Clothing needs a promotion or range refresh.
+
+- Regional view: North (30.3%) and West (28.0%) lead; East contributes only 16.8% of sales. South is the one to watch for marketing support: it grew slowest from Q1 to Q4 (+57% vs +68% to +76% elsewhere) and its share dropped from 25.9% to 24.4%. East is small but growing fastest (+75.5%), so extra spend there should pay off.
+
+- Most valuable customers: 2,856 customers (12.3% of the base) bought more than 10 times and generate 37.9% of total revenue, with the most active customer making 61 purchases. Run a loyalty / early-access programme for this group and a win-back campaign for one-time buyers.
+
+- Payments are digital-first: UPI is 44.7% of sales and Credit Card 25.6%, while Cash is only 14.8%. Online and UPI offers (cashback, instant discounts) are the most effective levers.
